@@ -1,0 +1,19 @@
+// EPS32 Bck EMF Detector
+// Corrected and improve code
+
+const int emfPin = 34; // A valid Adc pin(e.g., GPI034) for the analogRead
+void setup() { 
+Serial.begin(115200);
+// No need to set pin mode for analogRead
+}
+
+void loop() {
+int emfValue = analogRead(emfPin);
+
+// Use a more appropriate threshold based on 0-4095 range
+if (emfValve >500) {
+serial.print("Back EMF detected! Value:");
+}
+// A small delay to prevent serial monitor from being flooded
+delay(10);
+}
